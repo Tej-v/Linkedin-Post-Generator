@@ -1,4 +1,5 @@
 import os
+import streamlit as st
 from openai import OpenAI
 from dotenv import load_dotenv
 
@@ -7,7 +8,13 @@ load_dotenv()
 
 
 #Initialise OpenAI Client
-client = OpenAI(api_key = os.getenv("OPENAI_API_KEY"))
+# Try Streamlit secrets first (for deployment), then fall back to .env (for local)
+try:
+    api_key = st.secrets["OPENAI_API_KEY"]
+except:
+    api_key = os.getenv("OPENAI_API_KEY")
+
+client = OpenAI(api_key=api_key)
 
 def generate_linkedin_post(topic, tone, length, temperature=0.7, top_p=1.0):
     """
