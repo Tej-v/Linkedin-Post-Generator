@@ -289,13 +289,13 @@ This project is open source and available under the MIT License. You are free to
 
 ## Author
 
-**Your Name**
+Tejaswini Velpula
 
-LinkedIn: [Your LinkedIn Profile](https://linkedin.com/in/yourprofile)
+LinkedIn: (https://linkedin.com/in/tejaswini-velpula)
 
 GitHub: [@Tej-v](https://github.com/Tej-v)
 
-Email: your.email@example.com
+Email: velpula.tejaswini@outlook.com
 
 ---
 
@@ -316,7 +316,7 @@ This project was made possible through the following resources and technologies:
 
 **Status:** Active and deployed at https://linkedin-post-generator-8888.streamlit.app/
 
-**Last Updated:** December 2025
+**Last Updated:** November 2025
 
 For questions, issues, or feature requests, please open an issue on the GitHub repository or contact the author directly.
 
@@ -325,5 +325,6 @@ For questions, issues, or feature requests, please open an issue on the GitHub r
 **If you find this project useful, please consider starring the repository on GitHub to help others discover it.**
 
 *Built with Python, OpenAI, and Streamlit*
+
 
 
